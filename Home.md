@@ -1,6 +1,6 @@
 # Welcome to the community wiki!
 
-New here?  Not sure what Factropy is yet?  Learn more [about the game](about-the-game.md).
+New here?  Not sure what Factropy is yet?  Learn more [[about the game|about-the-game.md]].
 
 # Download
 Factropy is available for download on [itch.io](https://dorfl.itch.io/factropy). The game is available at "Name your
