@@ -1,4 +1,3 @@
-# About the game
 Factropy is two parts [Factorio](https://factorio.com), one part [Satisfactory](https://satisfactorygame.com), a dash
 of old-school RTS and a bunch of loose ideas a certain solo developer failed to mod into one of those games. Perhaps
 others will also enjoy this mix tape!
