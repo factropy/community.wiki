@@ -1,6 +1,6 @@
 ## Guides
 
-* Use the [[SpaceBar popup|SpaceBar Popup]] window for map resource loads, crafter status and bottleneck hunting, container storage levels etc
+* Use the [[SpaceBar popup|SpaceBar Popup]] window on anything in the game for context info and available key-bindings
 
 ## Early-game entities
 
