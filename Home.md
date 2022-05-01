@@ -1,1 +1,2 @@
-[[Container]]
+* [[Miner]]
+* [[Container]]
