@@ -5,6 +5,7 @@
 ## Early-game entities
 
 * [[Miner]]
+* [[Belt|Belts]]
 * [[Crusher]]
 * [[Container]]
 * [[Furnace]]
