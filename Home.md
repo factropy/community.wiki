@@ -1,3 +1,4 @@
 * [[Miner]]
 * [[Crusher]]
 * [[Container]]
+* [[Furnace]]
