@@ -14,7 +14,7 @@ Set an upper limit count for the item:
 
 ![Container-config-3](https://imagedelivery.net/qhB6R5DTTxv7-fmtNxn4IA/1bc9a04f-80b5-4b93-f7b7-2b12e0659e00/small)
 
-Arms, Loaders and Drones will all respect the item limit. If it seems like a container should be accepting something when it isn't, double-check the limits you have in place. It's fine to store multiple types of item in a single containers:
+Arms, Loaders and Drones will all respect the item limit. If it seems like a container should be accepting something when it isn't, double-check the limits you have in place. It's fine to store multiple types of item in a single container:
 
 ![Container-config-4](https://imagedelivery.net/qhB6R5DTTxv7-fmtNxn4IA/8e29ee03-a91b-4b61-c71c-102c4e64b100/small)
 
